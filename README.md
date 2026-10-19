@@ -70,6 +70,7 @@ To build or run this project locally, you will need:
 - [Node.js](https://nodejs.org/) (v18 or newer)
 - [Rust](https://www.rust-lang.org/tools/install) (latest stable)
 - A Windows Operating System
+- A MacOS Apple Silicon M1/M2/M3/M4
 
 ### Clone & Run
 
