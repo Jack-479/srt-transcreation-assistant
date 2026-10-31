@@ -5,6 +5,16 @@
 *This is a fork of jasial2's original translation assistant. The UI code and core logic belong to the original author. This fork has been adapted by **@Jack-479** to enable native compilation on macOS (Apple Silicon) systems using development containers and updated Tauri/WebKit dependencies.*
 ---
 
+## 🚀 Quick Download / Descarga Rápida
+
+* **🍏 For macOS Users (Apple Silicon M1/M2/M3/M4):**  
+  👉 Click here to download the ready-to-use installer: **[Download v1.0.0-mac (.dmg)](https://github.com)**
+  
+* **💻 For Windows Users:**  
+  👉 Please follow the original local compilation instructions or visit the upstream repository by [jasial2](https://github.com).
+
+---
+
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey.svg)
