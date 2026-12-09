@@ -79,7 +79,8 @@ This application uses Google's Gemini AI (specifically models like `gemini-3.1-p
 To build or run this project locally, you will need:
 - [Node.js](https://nodejs.org/) (v18 or newer)
 - [Rust](https://www.rust-lang.org/tools/install) (latest stable)
-- A Windows Operating System
+- A macOS Operating System Recommended: macOS 15 Sequoia (and later versions) with Apple Silicon M1/M2/M3/M4
+- Not compatible with Macs using Intel chips
 
 ### Clone & Run
 
